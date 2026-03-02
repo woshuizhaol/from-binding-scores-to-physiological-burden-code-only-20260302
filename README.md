@@ -1,16 +1,15 @@
-# From Binding Scores to Physiological Burden (Code Only)
+# From Binding Scores to Physiological Burden
 
-This repository contains code only (no raw data, no processed data, no result artifacts).
+This repository provides the analysis pipeline and scripts used in the study.
 
 ## Included
 - `project_OBI/src/` : all pipeline scripts (`01`-`14`)
 - `project_OBI/run_pipeline.sh` : main pipeline entry script
 - `project_OBI/README_project_OBI.md` : original project readme snapshot
 
-## Not Included
-- Raw datasets (`.sdf`, `.xpt`, `.xlsx`, etc.)
-- Intermediate/processed outputs (`data_processed/`, `models/`, `results/`)
-- Any local execution cache or environment files
+## Data Preparation
+- Place required input files under `project_OBI/data_raw/` according to `project_OBI/src/config.py`.
+- Run outputs are generated under `project_OBI/data_processed/`, `project_OBI/models/`, and `project_OBI/results/`.
 
 ## Pipeline Overview
 1. Ligand preparation
@@ -35,5 +34,4 @@ bash run_pipeline.sh anionic
 ```
 
 ## Notes
-- This is a code-only publication companion repository.
 - Data paths and target configuration are defined in `project_OBI/src/config.py`.
