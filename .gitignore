@@ -1,0 +1,24 @@
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Data and outputs
+project_OBI/data_raw/
+project_OBI/data_processed/
+project_OBI/models/
+project_OBI/results/
+project_OBI/logs/
+
+# Secrets
+*.key
+*.pem
+.env
